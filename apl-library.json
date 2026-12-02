@@ -1,0 +1,18 @@
+{
+  "name": "semantick",
+  "version": "1.0.0",
+  "title": "مكتبة semantick للغة APL",
+  "description": "تنسيق الذكاء الاصطناعي. كلمات عربية للغة APL تلف حزمة semantic_kernel.",
+  "entry": "semantick_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "semantic-kernel"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "semantick"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-semantick"
+}
